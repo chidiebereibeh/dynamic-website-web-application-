@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML5 Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header>
+        <div class="container">
+            <section class="logo">
+                <b>SSL</b>
+                <span class="green-dot"></span>
+                <span class="green-dot"></span>
+                <span>SELF SERVICE LIBRARY</span>
+    
+            </section>
+    
+            <nav id="navbar">
+                <ul>
+                    <li><a href="Dynamic.html" class="nav-link">HOME</a></li>
+                    <li><a href="post.html" class="nav-link">POST</a></li>
+                    <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+                </ul>
+    
+            </nav>
+    
+        </div>
+    </header>
+
+    
+    <section class="contact-section">
+        <div class="form-container">
+            <h2>Contact Us</h2>
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Your name">
+                    <small class="error-message" id="nameError"></small>
+                </div>
+        
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Your email">
+                    <small class="error-message" id="emailError"></small>
+                </div>
+        
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="confirm" name="confirm">
+                    <label for="confirm">Confirm to send.</label>
+                    <small class="error-message" id="confirmError"></small>
+                </div>
+        
+                <button type="submit" id="sendBtn" disabled>Send</button>
+            </form>
+    </section>
+    
+</div>
+
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+
+
+<section>
+<!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h2>Contact Us</h2>
+        <p>If you have any questions, feel free to reach out!</p>
+      </div>
+  
+      <div class="footer-contact">
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:contact@example.com">contact@example.com</a></li>
+          <li><strong>Phone:</strong> <a href="tel:+1234567890">+1 234 567 890</a></li>
+          <li><strong>Address:</strong> 1234 Street Name, City, State</li>
+        </ul>
+      </div>
+  
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <a href="https://facebook.com" target="_blank">Facebook</a> |
+        <a href="https://twitter.com" target="_blank">Twitter</a> |
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2025 Your Company Name. All Rights Reserved.</p>
+    </div>
+  </footer>
+</section>
+</html>

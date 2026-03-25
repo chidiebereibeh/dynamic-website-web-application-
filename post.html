@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML5 Page</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    
+
+
+    <header>
+        <div class="container">
+            <section class="logo">
+                <b>SSL</b>
+                <span class="green-dot"></span>
+                <span class="green-dot"></span>
+                <span>SELF SERVICE LIBRARY</span>
+    
+            </section>
+    
+            <nav id="navbar">
+                <ul>
+                    <li><a href="Dynamic.html" class="nav-link">HOME</a></li>
+                    <li><a href="post.html" class="nav-link">POST</a></li>
+                    <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+                </ul>
+    
+            </nav>
+    
+        </div>
+    </header>
+
+
+    
+      </head>
+      <body>
+      
+      <h1>Posts</h1>
+      <div id="posts-container"></div>
+      <div class="loading" id="loading">Loading...</div>
+      <div class="error" id="error" style="display: none;">Failed to load data. Please try again.</div>
+      
+      <!-- Modal for User Profile -->
+      <div class="modal" id="user-modal">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 id="user-name"></h2>
+            <span class="close" onclick="closeModal()">&times;</span>
+          </div>
+          
+          <p><strong>Email:</strong> <span id="user-email"></span></p>
+          <p><strong>Address:</strong> <span id="user-address"></span></p>
+          <p><strong>Phone:</strong> <span id="user-phone"></span></p>
+          <p><strong>Company:</strong> <span id="user-company"></span></p>
+        </div>
+        <style>
+          body { font-family: Arial, sans-serif; padding: 20px; }
+          .post { border: 1px solid #ddd; margin-bottom: 20px; padding: 10px; border-radius: 5px; }
+          .comments { margin-top: 10px; padding-left: 20px; }
+          .username { color: blue; text-decoration: blue; cursor: pointer; }
+          .loading, .error { text-align: center; margin-top: 20px; }
+          .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.7); align-items: center; justify-content: center; }
+          .modal-content { background: #fff; padding: 20px; border-radius: 5px; max-width: 500px; width: 90%; }
+          .modal-header { display: flex; justify-content: space-between; align-items: center; }
+          .close { cursor: pointer; font-size: 20px; }
+          .empty-state { color: red; text-align: center; margin-top: 10px; }
+        </style>
+
+      </div>
+      
+      
+      </body>
+      </html>
+    
+
+
+    <script src="script.js"></script>
+
+
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h2>Contact Us</h2>
+      <p>If you have any questions, feel free to reach out!</p>
+    </div>
+
+    <div class="footer-contact">
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:contact@example.com">contact@example.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+1234567890">+1 234 567 890</a></li>
+        <li><strong>Address:</strong> 1234 Street Name, City, State</li>
+      </ul>
+    </div>
+
+ 
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Your Company Name. All Rights Reserved.</p>
+  </div>
+</footer>
+</html>
